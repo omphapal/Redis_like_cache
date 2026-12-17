@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # OmCache Studio 0.1.0
 
 A local Java 25 database with a binary RESP2 listener, CLI, embedded API and optional read-only Studio. This is a single-node developer release. Keep important data elsewhere while evaluating it. [Compatibility](COMPATIBILITY.md) describes the tested subset. [Progress](PROGRESS.md) maps it to the specification.
@@ -120,3 +121,6 @@ Studio opens in Explorer. Slash focuses search. Choose Prefix for literal names 
 For an isolated container after building from source, run `docker compose up --build` then `docker compose exec cache java -jar omcache-cli.jar PING`. It uses container loopback only. There are no host port mappings. Use the native launchers for the browser. Container execution has not been verified here.
 
 To repackage a verified source tree, run `python scripts/package_release.py` after the build and review the resulting archives in release. The repository owner has not selected a license for OmCache. Third-party notices are in the Studio assets.
+=======
+# Redis_like_cache
+>>>>>>> 27b2e2138c96aed3bf898aec9d4b1dad6e0c61ae
