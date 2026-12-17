@@ -1,0 +1,4 @@
+Redis server v=7.2.7 sha=00000000:0 malloc=libc bits=64 build=46c879e745d52faf
+572 checks, 0 mismatches []
+Valkey server v=8.0.2 sha=00000000:1 malloc=libc bits=64 build=cd38922070265004
+572 checks, 0 mismatches []

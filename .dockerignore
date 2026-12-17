@@ -1,0 +1,5 @@
+*
+!dist/
+dist/*
+!dist/omcache-server.jar
+!dist/omcache-cli.jar

@@ -1,0 +1,6 @@
+OmCache listening on 127.0.0.1:41201
+Loopback mixed 90% GET 10% SET, 32 bytes, 10000 keys, 2 clients, pipeline 8
+Warmup 44274 ops/s, batch p50 254.5 p95 580.1 p99 1263.2 us, 4992 requests
+Run 1 114989 ops/s, batch p50 116.0 p95 212.7 p99 299.8 us, 24992 requests
+Run 2 129363 ops/s, batch p50 104.8 p95 200.2 p99 315.9 us, 24992 requests
+Run 3 154463 ops/s, batch p50 87.5 p95 155.5 p99 227.9 us, 24992 requests

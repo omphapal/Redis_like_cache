@@ -1,0 +1,9 @@
+# Trust boundary
+
+Run under a private operating-system account in a writable private folder. The RESP listener binds to IPv4 loopback. All local clients have full database access by default. Use --auth on shared machines, provision a random OMCACHE_PASSWORD of at least 16 characters outside command history and use `cli.cmd --auth` in a terminal with that variable. Avoid credentials in command lines, profiles and issue reports. There is a single default user. There is no server TLS, user database or namespace ACL. Do not expose the ports via tunnels, proxies or port forwarding.
+
+Studio has separate authentication. Claim the one-time startup code at the exact displayed origin. The read-only session can view every key and value, including when RESP authentication is enabled. Keep server output private. Cookies last for the browser session or server lifetime. Restart to revoke access. The API checks Host, same-origin POSTs, an HttpOnly SameSite=Strict session and a CSRF token. Do not run untrusted local services or browser extensions alongside sensitive data. Console commands are allowlisted.
+
+Snapshots and journals are plaintext. Diagnostic events contain key names, causes and timestamps. Slow timing entries include an allowlisted command name or OTHER. No arguments are retained there. Opt-in history does hold raw strings. Disable it for private data. CLI export writes raw bytes. Do not share dumps, startup output, cookies, browser traces or local secrets.
+
+Limits include 2 MiB RESP frames, 1 MiB arguments, 4096 arguments, 16 MiB reserved partial input across sessions, 32 MiB queued output and 64 KiB HTTP request bodies. These limits reduce pressure without guaranteeing survival under hostile traffic. Report defects privately to the repository owner using sanitized reproductions.

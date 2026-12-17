@@ -1,0 +1,17 @@
+.codex/
+target/
+dist/
+node_modules/
+*.log
+*.class
+.env*
+*.aof
+*.omc
+*.lock
+*.jfr
+__pycache__/
+.idea/
+.DS_Store
+data/
+.omcache-*.run*
+release/

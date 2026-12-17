@@ -1,0 +1,15 @@
+services:
+  cache:
+    build: .
+    init: true
+    network_mode: none
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "java", "-Xmx64m", "-jar", "omcache-cli.jar", "PING"]
+      interval: 30s
+      timeout: 6s
+      retries: 3

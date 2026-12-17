@@ -1,0 +1,6 @@
+{"mode": "closed", "count": 39936, "ops": 31387, "serverP99us": 2.684, "wireP99us": 85.165}
+{"mode": "open", "firstRowMs": 323.8, "firstScanBytes": 9876, "count": 35840, "ops": 28558, "serverP99us": 92.906, "wireP99us": 148.228, "domRows": 128, "retainedJSBytes": 4293020}
+{"mode": "open", "firstRowMs": 282.8, "firstScanBytes": 9876, "count": 33792, "ops": 26748, "serverP99us": 25.908, "wireP99us": 197.48, "domRows": 128, "retainedJSBytes": 4331140}
+{"mode": "closed", "count": 31744, "ops": 25195, "serverP99us": 32.768, "wireP99us": 194.015}
+{"mode": "closed", "count": 27648, "ops": 21691, "serverP99us": 139.195, "wireP99us": 311.868}
+{"mode": "open", "firstRowMs": 438.3, "firstScanBytes": 9876, "count": 22528, "ops": 17565, "serverP99us": 24.066, "wireP99us": 497.07, "domRows": 128, "retainedJSBytes": 4292188}

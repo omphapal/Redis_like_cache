@@ -1,0 +1,16 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>dev.omcache</groupId>
+    <artifactId>omcache</artifactId>
+    <version>0.1.0</version>
+  </parent>
+  <artifactId>omcache-client</artifactId>
+  <dependencies>
+    <dependency>
+      <groupId>dev.omcache</groupId>
+      <artifactId>omcache-protocol</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+  </dependencies>
+</project>

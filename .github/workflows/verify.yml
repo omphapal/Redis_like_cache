@@ -1,0 +1,43 @@
+name: Verify OmCache
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  local-server:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - if: runner.os == 'Windows'
+        shell: cmd
+        run: build.cmd
+      - if: runner.os == 'Linux'
+        run: ./build.sh
+      - run: python tests/release.py
+      - if: runner.os == 'Linux'
+        run: |
+          ./mvnw -B -ntp install
+          ./mvnw -B -ntp -f omcache-spring-boot-starter/pom.xml verify
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          npm install --prefix .qa --ignore-scripts --no-save axe-core@4.10.3
+          AXE_JS=.qa/node_modules/axe-core/axe.min.js python tests/browser.py
+          PYTHONPATH=tests python studio/tests/key_filters.py
+          python tests/demo.py
